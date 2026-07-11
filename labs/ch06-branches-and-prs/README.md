@@ -12,6 +12,9 @@ Create a feature branch and open a PR.
 
 Follow the chapter instructions in Zoho Learn and use this folder for practice.
 
+## Chapter 6 Practice: Branch-based Workflow
+Customer email cleaning should trim whitespace and convert emails to lowercase before downstream matching.
+
 ## Submission
 
 Submit the required command output, screenshot, or pull request link in Zoho Learn.
