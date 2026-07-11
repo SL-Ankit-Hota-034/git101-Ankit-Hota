@@ -12,6 +12,8 @@ Clone, push, pull, and inspect remotes.
 
 Follow the chapter instructions in Zoho Learn and use this folder for practice.
 
+### This is the Practice message for Chapter 5. ### 
+
 ## Submission
 
 Submit the required command output, screenshot, or pull request link in Zoho Learn.
